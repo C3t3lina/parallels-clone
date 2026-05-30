@@ -1,0 +1,19 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode / Swift
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Windows / .NET
+bin/
+obj/
+*.user
+*.suo
+
+# Local config
+.env
+.env.*
